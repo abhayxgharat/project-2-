@@ -1,0 +1,387 @@
+{
+  "id": "oyster",
+  "scientificName": "Pleurotus ostreatus",
+  "totalDays": 28,
+  "name": {
+    "en": "Oyster Mushroom",
+    "mr": "धिंगरी / ऑयस्टर अळिंबी (Oyster)"
+  },
+  "subtitle": {
+    "en": "Straw substrate bag cultivation · 28-day cycle",
+    "mr": "भुसा / पेंढा बॅग पद्धत · २८ दिवसांचे चक्र"
+  },
+  "overview": {
+    "en": "Oyster mushrooms grow rapidly on pasteurized paddy or wheat straw packed in polybags. After white mycelium fills the bag, slits are opened and high humidity, diffused daylight, and fresh air produce fan-shaped clusters.",
+    "mr": "धिंगरी अळिंबी पाश्चराइज्ड भाताच्या पेंढ्यावर किंवा गव्हाच्या भुशावर प्लास्टिक पिशव्यांत झपाट्याने वाढते. पिशवी पांढरी झाल्यावर तिला काप देऊन आर्द्रता, अप्रत्यक्ष उजेड व ताजी हवा दिल्यास पंख्यासारखे घड तयार होतात."
+  },
+  "harvestIndicators": {
+    "en": [
+      "Fan-shaped caps reach 6 to 10 cm across with fleshy, firm edges.",
+      "Cap margins flatten out or show a slight upward wave—harvest BEFORE edges dry, yellow, or release heavy white spore dust.",
+      "Twist the entire cluster gently at the base cleanly without tearing straw out of the bag."
+    ],
+    "mr": [
+      "पंख्यासारख्या टोप्या ६ ते १० सेमी रुंद व मांसल होतात.",
+      "टोपीच्या कडा सरळ होतात—त्या पिवळसर पडण्यापूर्वी किंवा पांढरी पावडर (बीजाणू) सोडण्यापूर्वी काढणी करा.",
+      "संपूर्ण घड मुळाशी हलकेच फिरवून काढा जेणेकरून पिशवीतील पेंढा बाहेर येणार नाही."
+    ]
+  },
+  "commonMistakes": {
+    "en": [
+      "Opening bags before 100% white colonization—uncolonized straw easily gets green mold.",
+      "Insufficient fresh air during fruiting, causing long coral-like stems with tiny deformed caps.",
+      "Too little humidity (< 75% RH) after opening slits, causing pinheads to dry up and die.",
+      "Keeping the fruiting room completely dark—oyster mushrooms need diffused daylight to form proper fan caps."
+    ],
+    "mr": [
+      "पिशवी १००% पांढरी होण्यापूर्वीच उघडणे—न भरलेल्या पेंढ्यावर हिरवी बुरशी लागते.",
+      "फळधारणेवेळी ताजी हवा कमी पडल्यास देठ लांब आणि टोप्या अतिशय लहान राहतात.",
+      "काप दिल्यानंतर आर्द्रता ७५% पेक्षा कमी झाल्यास लहान कोंब सुकून मरतात.",
+      "फळधारणेवेळी खोलीत पूर्ण अंधार ठेवणे—पंख्यासारख्या टोप्यांसाठी मंद अप्रत्यक्ष उजेड आवश्यक आहे."
+    ]
+  },
+  "contaminationWarnings": {
+    "en": [
+      "Green mold (Trichoderma): Bright green patches inside straw caused by poor straw pasteurization or excess dripping water. Isolate affected bags immediately.",
+      "Black/ink cap (Coprinus): Appears if straw was fermented poorly or too wet with excess ammonia. Keep straw well-drained.",
+      "Orange/pink mold: Fast-growing fuzzy orange spots in overly warm (>30°C) stagnant rooms. Remove infected bag away from farm."
+    ],
+    "mr": [
+      "हिरवी बुरशी (ट्रायकोडर्मा): पेंढा नीट निर्जंतुक न केल्यास किंवा पिशवीत पाणी साचल्यास हिरवे डाग दिसतात. बाधित पिशवी तात्काळ बाजूला काढा.",
+      "शाई अळिंबी (Coprinus): ओलावा जास्त असल्यास व वाफ नीट न झाल्यास काळ्या अळिंब्या उगवतात.",
+      "नारिंगी/गुलाबी बुरशी: खोलीत उष्णता (>३०°C) व हवा बंद असल्यास वेगाने पसरते. अशी पिशवी फार्मपासून दूर ठेवा."
+    ]
+  },
+  "stages": [
+    {
+      "id": "colonization",
+      "dayStart": 1,
+      "dayEnd": 12,
+      "name": {
+        "en": "Substrate Colonization (Spawn Run)",
+        "mr": "पेंढा भरण्याची अवस्था (स्पॉन रन)"
+      },
+      "tempMin": 22,
+      "tempMax": 28,
+      "humidityMin": 70,
+      "humidityMax": 80,
+      "ventilation": {
+        "en": "Keep bags tied with small breathing pinholes; provide gentle room ventilation to avoid heat buildup inside bags.",
+        "mr": "पिशव्यांचे तोंड बांधलेले ठेवा (लहान हवा छिद्रे असावीत); खोलीत उष्णता साचू नये म्हणून सौम्य हवा खेळती ठेवा."
+      },
+      "watering": {
+        "en": "Do NOT spray water onto closed spawn-run bags! Only mist room floor if temperature rises above 29°C.",
+        "mr": "बंद पिशव्यांवर पाणी मारू नका! तापमान २९°C च्या वर गेल्यास फक्त खोलीच्या फरशीवर पाणी शिंपडा."
+      },
+      "light": {
+        "en": "Keep room dark or dim during colonization; avoid direct sunlight on plastic bags.",
+        "mr": "बुरशी वाढताना खोलीत अंधार किंवा मंद प्रकाश ठेवा; पिशव्यांवर थेट ऊन पडू देऊ नका."
+      },
+      "cleanliness": {
+        "en": "Space bags slightly apart on racks so heat escapes. Inspect daily for any green or black mold spots.",
+        "mr": "रॅकवर पिशव्यांमध्ये थोडे अंतर ठेवा जेणेकरून उष्णता बाहेर पडेल. हिरव्या/काळ्या बुरशीसाठी दररोज तपासा."
+      },
+      "monitoring": {
+        "en": "Watch white mycelium spread from spawn layers across the golden straw until the bag turns solid white.",
+        "mr": "सोनेरी पेंढ्यावर बियाण्याच्या थरापासून पांढरे जाळे पसरताना पहा—पिशवी पूर्ण पांढरी होईपर्यंत वाट पहा."
+      }
+    },
+    {
+      "id": "slitting_pinning",
+      "dayStart": 13,
+      "dayEnd": 15,
+      "name": {
+        "en": "Bag Slitting & Pinhead Initiation",
+        "mr": "पिशवी कापणे व कोंब फुटणे"
+      },
+      "tempMin": 18,
+      "tempMax": 24,
+      "humidityMin": 85,
+      "humidityMax": 92,
+      "ventilation": {
+        "en": "Increase fresh air exchange! Fresh oxygen and a slight temperature drop trigger dense pinhead clusters at slits.",
+        "mr": "ताज्या हवेचा प्रवाह वाढवा! ताजा ऑक्सिजन व किंचित थंड हवेमुळे कापलेल्या जागी कोंबांचे घड फुटतात."
+      },
+      "watering": {
+        "en": "Mist fine water fog in the air and around bags 2–3 times daily to keep humidity 85–92%. Avoid flooding slits.",
+        "mr": "दिवसातून २–३ वेळा हवेत व पिशव्यांभोवती धुके फवारणी करा जेणेकरून आर्द्रता ८५–९२% राहील."
+      },
+      "light": {
+        "en": "Provide 8–12 hours of diffused indirect daylight (bright enough to read clearly, no direct sun).",
+        "mr": "दिवसातून ८–१२ तास सौम्य अप्रत्यक्ष उजेड द्या (वाचता येईल इतका उजेड, पण थेट ऊन नको)."
+      },
+      "cleanliness": {
+        "en": "Sanitize blade with rubbing alcohol or flame before cutting slits in colonized bags.",
+        "mr": "पिशव्यांना काप देण्यापूर्वी ब्लेड अल्कोहोल किंवा आगीवर निर्जंतुक करा."
+      },
+      "monitoring": {
+        "en": "Look along the slits for clusters of tiny 2–5 mm greyish-white coral-like pinheads.",
+        "mr": "कापलेल्या जागेवर २–५ मिमी आकाराचे राखाडी-पांढरे सूक्ष्म कोंबांचे पुंजके पहा."
+      }
+    },
+    {
+      "id": "fruiting_fanning",
+      "dayStart": 16,
+      "dayEnd": 21,
+      "name": {
+        "en": "Fruiting Body Growth & Fanning",
+        "mr": "फळधारणा व पंख्यासारखी वाढ"
+      },
+      "tempMin": 18,
+      "tempMax": 25,
+      "humidityMin": 80,
+      "humidityMax": 90,
+      "ventilation": {
+        "en": "Provide strong fresh air circulation! Oyster caps grow flat, wide, and meaty only when CO₂ stays low.",
+        "mr": "भरपूर ताजी हवा खेळती ठेवा! CO₂ कमी राहिल्यासच ऑयस्टरच्या टोप्या रुंद, सुंदर व मांसल होतात."
+      },
+      "watering": {
+        "en": "Mist lightly 2–3 times a day depending on room dryness. Never allow water to pool inside cupped mushroom caps.",
+        "mr": "कोरडेपणानुसार दिवसातून २–३ वेळा हलकी फवारणी करा. टोप्यांच्या आत पाणी साचून राहू देऊ नका."
+      },
+      "light": {
+        "en": "Consistent indirect daylight helps develop natural pearl-grey cap color and strong stems.",
+        "mr": "नियमित अप्रत्यक्ष उजेडामुळे टोप्यांना नैसर्गिक रंग व मजबूत देठ मिळतो."
+      },
+      "cleanliness": {
+        "en": "Keep floor damp-clean (not muddy) and ensure fly screens remain tightly closed.",
+        "mr": "फरशी स्वच्छ व किंचित ओलसर ठेवा आणि कीटकनाशक जाळ्या बंद असल्याची खात्री करा."
+      },
+      "monitoring": {
+        "en": "Watch overlapping fan caps double in width almost every 24 hours.",
+        "mr": "एकावर एक रचलेल्या पंख्यासारख्या टोप्या दर २४ तासांनी वेगाने मोठ्या होताना पहा."
+      }
+    },
+    {
+      "id": "harvest_flush2",
+      "dayStart": 22,
+      "dayEnd": 28,
+      "name": {
+        "en": "Harvest Window & Flush 2 Prep",
+        "mr": "काढणी व दुसऱ्या पिकाची तयारी"
+      },
+      "tempMin": 18,
+      "tempMax": 25,
+      "humidityMin": 80,
+      "humidityMax": 85,
+      "ventilation": {
+        "en": "Keep fresh air flowing cleanly; reduce misting right before harvest so caps are crisp, not soggy.",
+        "mr": "ताजी हवा कायम ठेवा; काढणीच्या काही तास आधी फवारणी कमी करा म्हणजे अळिंबी ताजी व टणक राहील."
+      },
+      "watering": {
+        "en": "Stop misting 4 hours before picking. After harvest, clean stubs and rest bags 3 days before resuming misting.",
+        "mr": "काढणीपूर्वी ४ तास फवारणी बंद करा. काढणीनंतर उरलेले देठ साफ करून ३ दिवस विश्रांती द्या, मग पुन्हा फवारणी सुरू करा."
+      },
+      "light": {
+        "en": "Moderate diffused daylight.",
+        "mr": "मध्यम अप्रत्यक्ष उजेड."
+      },
+      "cleanliness": {
+        "en": "Harvest before heavy white spore dust releases (spores can irritate breathing and coat shelves).",
+        "mr": "जास्त पांढरे बीजाणू (Spore dust) सुटण्यापूर्वीच काढणी करा, ज्यामुळे श्वसनाचा त्रास होणार नाही."
+      },
+      "monitoring": {
+        "en": "Pick clusters when cap margins flatten and turn wavy; prepare clean bags for the second flush.",
+        "mr": "टोपीच्या कडा सरळ व नागमोडी झाल्यावर घड काढा आणि दुसऱ्या पिकासाठी पिशव्या स्वच्छ ठेवा."
+      }
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stageId": "colonization",
+      "size": { "en": "Fresh straw & spawn layers (0 mm)", "mr": "ताजा पेंढा व बियाण्याचे थर (० मिमी)" },
+      "description": { "en": "Bagging day. Pasteurized golden straw and grain spawn are packed firmly in a clear bag.", "mr": "बॅग भरण्याचा दिवस. पाश्चराइज्ड सोनेरी पेंढा व स्पॉन थरांमध्ये घट्ट भरले आहे." },
+      "nextExpect": { "en": "Spawn grains will begin growing fuzzy white threads onto surrounding straw.", "mr": "उद्यापासून स्पॉन कणांमधून पेंढ्यावर पांढरे धागे पसरू लागतील." }
+    },
+    {
+      "day": 2,
+      "stageId": "colonization",
+      "size": { "en": "1–2 mm white fuzz on grains", "mr": "१–२ मिमी पांढरी लव" },
+      "description": { "en": "Grain spawn activates inside the moist straw and starts forming white halos.", "mr": "ओलसर पेंढ्यात बियाणे सक्रिय होऊन त्याभोवती पांढरी लव दिसू लागते." },
+      "nextExpect": { "en": "Visible white spots will expand outward from every spawn layer.", "mr": "प्रत्येक बियाण्याच्या थरातून पांढरे ठिपके बाहेर पसरतील." }
+    },
+    {
+      "day": 3,
+      "stageId": "colonization",
+      "size": { "en": "5–8 mm white patches", "mr": "५–८ मिमी पांढरे ठिपके" },
+      "description": { "en": "Healthy white mycelial rings expand across nearby golden straw pieces.", "mr": "निरोगी पांढरी बुरशी जवळच्या पेंढ्याच्या काड्यांवर पसरत आहे." },
+      "nextExpect": { "en": "Separate white patches will start merging into wide bands.", "mr": "वेगवेगळे पांढरे ठिपके जोडून रुंद पट्टे तयार होतील." }
+    },
+    {
+      "day": 4,
+      "stageId": "colonization",
+      "size": { "en": "~20% bag colonized", "mr": "सुमारे २०% बॅग पांढरी" },
+      "description": { "en": "Fluffy white mycelium forms clear horizontal bands around spawn layers.", "mr": "बियाण्याच्या थरांभोवती मऊ पांढरे पट्टे स्पष्ट दिसू लागतात." },
+      "nextExpect": { "en": "Mycelium will bridge across straw gaps between layers.", "mr": "थरांमधील पोकळी बुरशीच्या जाळ्याने भरू लागेल." }
+    },
+    {
+      "day": 5,
+      "stageId": "colonization",
+      "size": { "en": "~32% bag colonized", "mr": "सुमारे ३२% बॅग पांढरी" },
+      "description": { "en": "Fast-growing Oyster mycelium weaves steadily upward and downward through straw.", "mr": "वेगाने वाढणारे ऑयस्टरचे जाळे पेंढ्यात वर व खाली पसरत आहे." },
+      "nextExpect": { "en": "Check that bags do not overheat in the center.", "mr": "पिशवीच्या मधोमध जास्त उष्णता वाढणार नाही याची काळजी घ्या." }
+    },
+    {
+      "day": 6,
+      "stageId": "colonization",
+      "size": { "en": "~45% bag colonized", "mr": "सुमारे ४५% बॅग पांढरी" },
+      "description": { "en": "Nearly half of the straw bag is now bound by creamy-white mycelium.", "mr": "जवळपास अर्धी पिशवी पांढऱ्या बुरशीच्या जाळ्याने बांधली गेली आहे." },
+      "nextExpect": { "en": "Bands will merge into a continuous white sheath tomorrow.", "mr": "उद्या हे थर एकमेकांत मिसळून अखंड पांढरे होतील." }
+    },
+    {
+      "day": 7,
+      "stageId": "colonization",
+      "size": { "en": "~58% bag colonized", "mr": "सुमारे ५८% बॅग पांढरी" },
+      "description": { "en": "Over half the bag turns bright white; slight condensation droplets appear inside plastic.", "mr": "अर्ध्याहून अधिक पिशवी पांढरी झाली असून आत हलके बाष्पाचे थेंब दिसतात." },
+      "nextExpect": { "en": "Remaining straw pockets will rapidly fill over days 8–10.", "mr": "उरलेला सोनेरी पेंढा दिवस ८–१० दरम्यान वेगाने पांढरा होईल." }
+    },
+    {
+      "day": 8,
+      "stageId": "colonization",
+      "size": { "en": "~70% bag colonized", "mr": "सुमारे ७०% बॅग पांढरी" },
+      "description": { "en": "Dense white mycelium tightly grips straw fibers, turning the bag firm.", "mr": "दाट पांढऱ्या जाळ्याने पेंढ्याला घट्ट पकडल्याने पिशवी टणक होऊ लागते." },
+      "nextExpect": { "en": "Only small golden patches remain visible along the outer bag wall.", "mr": "पिशवीच्या कडेला फक्त थोडाच सोनेरी पेंढा शिल्लक राहील." }
+    },
+    {
+      "day": 9,
+      "stageId": "colonization",
+      "size": { "en": "~82% bag colonized", "mr": "सुमारे ८२% बॅग पांढरी" },
+      "description": { "en": "Almost the entire substrate block looks snowy white with rich mycelial texture.", "mr": "जवळपास संपूर्ण पिशवी बर्फासारखी पांढरी दिसू लागली आहे." },
+      "nextExpect": { "en": "Last straw gaps will close over the next 2–3 days.", "mr": "पुढील २–३ दिवसांत शेवटच्या फटीही पांढऱ्या होतील." }
+    },
+    {
+      "day": 10,
+      "stageId": "colonization",
+      "size": { "en": "~90% bag colonized", "mr": "सुमारे ९०% बॅग पांढरी" },
+      "description": { "en": "Bag feels solid and spongy-firm; pure white mycelium covers almost every straw.", "mr": "पिशवी घट्ट व एकसंध झाली असून सर्वत्र शुद्ध पांढरे जाळे आहे." },
+      "nextExpect": { "en": "Mycelium matures for 2 more days so it has strength for heavy fruiting.", "mr": "चांगल्या पिकासाठी बुरशी अजून २ दिवस परिपक्व होईल." }
+    },
+    {
+      "day": 11,
+      "stageId": "colonization",
+      "size": { "en": "~96% bag colonized", "mr": "सुमारे ९६% बॅग पांढरी" },
+      "description": { "en": "Full colonization nearly complete; thicker white knots may begin forming under plastic.", "mr": "जवळपास पूर्ण वाढ; प्लास्टिकच्या आत पांढऱ्या गाठी दिसू शकतात." },
+      "nextExpect": { "en": "Tomorrow the block reaches 100% solid white maturity.", "mr": "उद्या बॅग १००% घट्ट व परिपक्व होईल." }
+    },
+    {
+      "day": 12,
+      "stageId": "colonization",
+      "size": { "en": "100% solid white block", "mr": "१००% घट्ट पांढरा ठोकळा" },
+      "description": { "en": "Colonization complete! The bag is a firm, uniform snowy-white cylinder.", "mr": "स्पॉन रन पूर्ण! संपूर्ण पिशवी एकसमान बर्फासारखी पांढरी व घट्ट झाली आहे." },
+      "nextExpect": { "en": "Tomorrow cut clean slits in the bag, raise humidity, and introduce light & fresh air.", "mr": "उद्या पिशवीला स्वच्छ काप द्या आणि आर्द्रता, उजेड व ताजी हवा वाढवा." }
+    },
+    {
+      "day": 13,
+      "stageId": "slitting_pinning",
+      "size": { "en": "Fresh slits opened", "mr": "पिशवीवर ताजे काप दिले" },
+      "description": { "en": "Bag slitting day! Clean vertical or X-cuts expose fresh white mycelium to air and light.", "mr": "काप देण्याचा दिवस! स्वच्छ उभ्या किंवा X आकाराच्या कापांमुळे बुरशीला हवा व उजेड मिळतो." },
+      "nextExpect": { "en": "Exposed mycelium will knot into tiny pinhead clusters within 24–48 hours.", "mr": "२४–४८ तासांत कापांच्या जागी सूक्ष्म कोंबांचे पुंजके तयार होतील." }
+    },
+    {
+      "day": 14,
+      "stageId": "slitting_pinning",
+      "size": { "en": "2–4 mm coral pin clusters", "mr": "२–४ मिमी कोंबांचे पुंजके" },
+      "description": { "en": "Tiny greyish-white coral-like primordia push out along the bag slits.", "mr": "कापलेल्या फटीतून लहान राखाडी-पांढरे कोंबांचे पुंजके बाहेर डोकावतात." },
+      "nextExpect": { "en": "Tiny pin tips will darken slightly to pearl-grey and elongate.", "mr": "हे लहान कोंब थोडे गडद राखाडी होऊन लांब वाढू लागतील." }
+    },
+    {
+      "day": 15,
+      "stageId": "slitting_pinning",
+      "size": { "en": "6–10 mm distinct pins", "mr": "६–१० मिमी स्पष्ट कोंब" },
+      "description": { "en": "Clear tiny stems with miniature rounded caps cluster tightly at every slit.", "mr": "प्रत्येक कापावर लहान देठ आणि सूक्ष्म गोल टोप्यांचे घट्ट घड स्पष्ट दिसतात." },
+      "nextExpect": { "en": "Miniature caps will begin flaring outward into delicate baby oyster fans.", "mr": "लहान टोप्या उद्यापासून पंख्यासारख्या पसरण्यास सुरुवात करतील." }
+    },
+    {
+      "day": 16,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "1.2–1.8 cm baby ears", "mr": "१.२–१.८ सेमी लहान टोप्या" },
+      "description": { "en": "Young oyster caps tilt upward and outward like miniature curved shells.", "mr": "कोवळ्या ऑयस्टर टोप्या लहान शंखासारख्या वर व बाहेर झुकू लागतात." },
+      "nextExpect": { "en": "Keep misting & fresh air steady—clusters will double in size tomorrow!", "mr": "फवारणी व ताजी हवा कायम ठेवा—उद्या घड आकाराने दुप्पट होतील!" }
+    },
+    {
+      "day": 17,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "2.0–3.0 cm cupped fans", "mr": "२.०–३.० सेमी कप-पंखे" },
+      "description": { "en": "Clusters expand rapidly; pale pearl-grey caps overlap like stepped shelves.", "mr": "घड वेगाने वाढतात; राखाडी-मोती रंगाच्या टोप्या एकावर एक रचल्या जातात." },
+      "nextExpect": { "en": "Fine gills become clearly visible along the curved underside of stems.", "mr": "देठाखालचे बारीक कल्ले (गिल्स) स्पष्टपणे दिसू लागतील." }
+    },
+    {
+      "day": 18,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "3.2–4.5 cm shell clusters", "mr": "३.२–४.५ सेमी शंख-घड" },
+      "description": { "en": "Broadening oyster shells with silky silver-cream tops and crisp decurrent gills.", "mr": "रुंद होणाऱ्या टोप्यांवर रेशमी चंदेरी-पांढरी चमक व खाली स्पष्ट रेषा दिसतात." },
+      "nextExpect": { "en": "Caps widen rapidly toward 5–6 cm; maintain strong fresh air exchange.", "mr": "टोप्या वेगाने ५–६ सेमी होतील; ताज्या हवेचा प्रवाह अखंड ठेवा." }
+    },
+    {
+      "day": 19,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "4.5–6.0 cm expanding fans", "mr": "४.५–६.० सेमी पसरणारे पंखे" },
+      "description": { "en": "Lush overlapping fan clusters; cap edges are still slightly curled downward.", "mr": "भरगच्च पंख्यांचे घड; टोप्यांच्या कडा अजून किंचित खाली वळलेल्या आहेत." },
+      "nextExpect": { "en": "Cap margins will flatten out over the next 2–3 days as maturity nears.", "mr": "पुढील २–३ दिवसांत टोप्यांच्या कडा सरळ होऊन काढणी जवळ येईल." }
+    },
+    {
+      "day": 20,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "5.5–7.2 cm lush fans", "mr": "५.५–७.२ सेमी टवटवीत घड" },
+      "description": { "en": "Thick, fleshy oyster clusters fan out widely around the substrate bag.", "mr": "पिशवीभोवती जाड व मांसल ऑयस्टर अळिंबीचे मोठे घड पसरलेले दिसतात." },
+      "nextExpect": { "en": "Avoid over-wetting caps so shelf life stays crisp.", "mr": "टोप्या जास्त ओल्या करू नका जेणेकरून अळिंबी अधिक काळ ताजी राहील." }
+    },
+    {
+      "day": 21,
+      "stageId": "fruiting_fanning",
+      "size": { "en": "6.5–8.5 cm pre-harvest fans", "mr": "६.५–८.५ सेमी काढणीपूर्व घड" },
+      "description": { "en": "Large pearl-cream caps with gently flattening margins—approaching harvest maturity.", "mr": "मोठ्या मोत्यासारख्या टोप्यांच्या कडा सरळ होऊ लागल्या आहेत—काढणी जवळ आली आहे." },
+      "nextExpect": { "en": "First harvest window opens tomorrow when edges flatten and turn slightly wavy!", "mr": "उद्या कडा सरळ व नागमोडी होताच पहिल्या काढणीची वेळ येईल!" }
+    },
+    {
+      "day": 22,
+      "stageId": "harvest_flush2",
+      "size": { "en": "7.5–9.5 cm prime harvest", "mr": "७.५–९.५ सेमी उत्तम काढणी" },
+      "description": { "en": "Peak harvest day! Broad, tender, wavy-edged oyster fans are crisp and spore-free.", "mr": "सर्वोत्तम काढणीचा दिवस! रुंद, मऊ व टवटवीत घड काढणीसाठी पूर्ण तयार आहेत." },
+      "nextExpect": { "en": "Harvest biggest clusters cleanly today before edges curl upward.", "mr": "कडा वर वळण्यापूर्वीच आज मोठे घड स्वच्छपणे काढून घ्या." }
+    },
+    {
+      "day": 23,
+      "stageId": "harvest_flush2",
+      "size": { "en": "8.0–10.5 cm full clusters", "mr": "८.०–१०.५ सेमी पूर्ण घड" },
+      "description": { "en": "Full-sized cascading oyster clusters at peak weight and culinary tenderness.", "mr": "पूर्ण वजनाचे व चवदार ऑयस्टर घड काढणीच्या शिखरावर आहेत." },
+      "nextExpect": { "en": "Unpicked caps will start releasing white spore dust tomorrow.", "mr": "न काढल्यास उद्या टोप्यांमधून पांढरी पावडर (बीजाणू) पडू लागेल." }
+    },
+    {
+      "day": 24,
+      "stageId": "harvest_flush2",
+      "size": { "en": "9.0–11.0 cm (late harvest)", "mr": "९.०–११.० सेमी (उशिराची काढणी)" },
+      "description": { "en": "Cap margins turn wavy/upturned and start dusting fine white spores below.", "mr": "टोपीच्या कडा वर वळतात आणि खाली पांढरी बीजाणू धूळ पडू लागते." },
+      "nextExpect": { "en": "Finish harvesting Flush 1 today and gently clean away old stem stubs.", "mr": "आज पहिली काढणी पूर्ण करा आणि उरलेले जुने देठ स्वच्छ करा." }
+    },
+    {
+      "day": 25,
+      "stageId": "harvest_flush2",
+      "size": { "en": "Post-harvest bag rest", "mr": "काढणीनंतर बॅग विश्रांती" },
+      "description": { "en": "First flush harvested! Old stem bases are cleaned from slits so the block can rest.", "mr": "पहिले पीक काढले! कापांवरील जुने देठ साफ करून बॅगला विश्रांती दिली आहे." },
+      "nextExpect": { "en": "Keep misting light for 2–3 days while the mycelium regains energy.", "mr": "बुरशीला पुन्हा ताकद येण्यासाठी २–३ दिवस फवारणी हलकी ठेवा." }
+    },
+    {
+      "day": 26,
+      "stageId": "harvest_flush2",
+      "size": { "en": "Resting white block", "mr": "विश्रांती घेणारी पांढरी बॅग" },
+      "description": { "en": "Mycelium heals around harvest slits and gathers moisture for the second flush.", "mr": "काढणीच्या जागी बुरशी पुन्हा भरून येते आणि दुसऱ्या पिकासाठी तयारी करते." },
+      "nextExpect": { "en": "Resume regular 85–90% humidity misting tomorrow to wake new pins.", "mr": "नवीन कोंब आणण्यासाठी उद्यापासून पुन्हा ८५–९०% आर्द्रता फवारणी सुरू करा." }
+    },
+    {
+      "day": 27,
+      "stageId": "harvest_flush2",
+      "size": { "en": "Re-hydration phase", "mr": "पुनर्ओलावा टप्पा" },
+      "description": { "en": "Fresh misting and airflow stimulate the substrate block to form Flush 2 primordia.", "mr": "ताजी फवारणी व हवेमुळे पिशवीत दुसऱ्या पिकाचे कोंब तयार होण्यास चालना मिळते." },
+      "nextExpect": { "en": "New baby pinhead clusters will emerge along slits within 1–2 days.", "mr": "१–२ दिवसांत कापांमधून दुसऱ्या पिकाचे नवीन लहान कोंब फुटतील." }
+    },
+    {
+      "day": 28,
+      "stageId": "harvest_flush2",
+      "size": { "en": "2–4 mm Flush 2 pins emerging", "mr": "२–४ मिमी दुसऱ्या पिकाचे कोंब" },
+      "description": { "en": "Second flush pinheads begin appearing—the cycle continues smoothly!", "mr": "दुसऱ्या पिकाचे लहान कोंब दिसू लागले आहेत—उत्पादन चक्र पुढे सुरू राहते!" },
+      "nextExpect": { "en": "Second flush mushrooms typically mature within 6–8 days.", "mr": "दुसरे पीक साधारण ६–८ दिवसांत काढणीस तयार होते." }
+    }
+  ]
+}

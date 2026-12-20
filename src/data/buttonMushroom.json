@@ -1,0 +1,469 @@
+{
+  "id": "button",
+  "scientificName": "Agaricus bisporus",
+  "totalDays": 35,
+  "name": {
+    "en": "Button Mushroom",
+    "mr": "बटण अळिंबी (Button Mushroom)"
+  },
+  "subtitle": {
+    "en": "Compost & casing bed cultivation · 35-day cycle",
+    "mr": "कंपोस्ट आणि केसिंग पद्धत · ३५ दिवसांचे चक्र"
+  },
+  "overview": {
+    "en": "Button mushrooms grow in pasteurized compost topped with a moist casing soil layer. They need a warm spawn run first, followed by cooler temperatures (15–18°C) and fresh air to form firm white buttons.",
+    "mr": "बटण अळिंबी पाश्चराइज्ड कंपोस्टवर ओलसर केसिंग मातीच्या थरात वाढते. सुरुवातीला स्पॉन रनसाठी उबदार तापमान आणि नंतर अळिंबी धरण्यासाठी थंड तापमान (१५–१८°C) व ताजी हवा लागते."
+  },
+  "harvestIndicators": {
+    "en": [
+      "Cap diameter reaches 3.5 to 5.5 cm with a firm, smooth white dome.",
+      "The thin membrane (veil) under the cap is still tightly closed and intact.",
+      "Harvest by gently twisting the stem at the soil base—do not yank large chunks of casing."
+    ],
+    "mr": [
+      "टोपीचा व्यास ३.५ ते ५.५ सेमी असून ती घट्ट व पांढरीशुभ्र असते.",
+      "टोपीखालचा पातळ पडदा (Veil) अजून बंद व अखंड असावा.",
+      "अळिंबी तोडताना देठ मुळाशी हलक्या हाताने फिरवून काढावा; माती उपटून निघू देऊ नये."
+    ]
+  },
+  "commonMistakes": {
+    "en": [
+      "Watering directly onto compost during spawn run, causing wet rot and green mold.",
+      "Keeping the room above 22°C after casing, which prevents pinhead formation.",
+      "Poor fresh air ventilation during fruiting, leading to tall stems and tiny caps.",
+      "Spraying heavy water droplets directly onto tiny pinheads, causing brown bacterial blotch."
+    ],
+    "mr": [
+      "स्पॉन रन दरम्यान थेट कंपोस्टवर पाणी फवारणे—यामुळे सड व हिरवी बुरशी लागते.",
+      "केसिंगनंतर खोलीचे तापमान २२°C पेक्षा जास्त राहिल्यास पिनहेड्स तयार होत नाहीत.",
+      "फळधारणेवेळी ताजी हवा न मिळाल्यास देठ लांब होतात आणि टोपी लहान राहते.",
+      "लहान पिनहेड्सवर जोरात पाणी फवारल्यास तपकिरी डाग (बॅक्टेरियल ब्लॉच) पडतात."
+    ]
+  },
+  "contaminationWarnings": {
+    "en": [
+      "Green mold (Trichoderma): Caused by unpasteurized compost or overly wet spots. Remove affected patch carefully and improve hygiene.",
+      "White cobweb mold: Fluffy fast-spreading grey-white web caused by stagnant air and excess surface moisture. Increase fresh air.",
+      "Bacterial blotch: Sticky yellow-brown spots on caps when water stays trapped on mushroom caps without airflow."
+    ],
+    "mr": [
+      "हिरवी बुरशी (ट्रायकोडर्मा): अपुरे पाश्चरायझेशन किंवा अति ओलसरपणामुळे येते. बाधित भाग काळजीपूर्वक काढून टाका.",
+      "कॉबवेब बुरशी: हवा खेळती नसल्यास व अति ओलावा असल्यास कापसासारखे राखाडी जाळे पसरते. ताजी हवा वाढवा.",
+      "बॅक्टेरियल ब्लॉच: फवारणीनंतर अळिंबीवर पाणी साचून राहिल्यास पिवळसर-तपकिरी चिकट डाग दिसतात."
+    ]
+  },
+  "stages": [
+    {
+      "id": "spawn_run",
+      "dayStart": 1,
+      "dayEnd": 12,
+      "name": {
+        "en": "Spawn Run (Mycelium Spread)",
+        "mr": "स्पॉन रन (बुरशीचे जाळे पसरणे)"
+      },
+      "tempMin": 22,
+      "tempMax": 25,
+      "humidityMin": 85,
+      "humidityMax": 90,
+      "ventilation": {
+        "en": "Keep vents mostly closed. High CO₂ helps white mycelium spread fast through compost.",
+        "mr": "खोली मुख्यतः बंद ठेवा. जास्त CO₂ मुळे कंपोस्टमध्ये बुरशीचे जाळे वेगाने पसरते."
+      },
+      "watering": {
+        "en": "Do NOT spray water directly on the compost bed. Mist only walls or floor if room humidity drops below 80%.",
+        "mr": "थेट कंपोस्ट बेडवर पाणी मारू नका. खोलीतील आर्द्रता ८०% पेक्षा कमी झाल्यास फक्त भिंती व फरशीवर फवारणी करा."
+      },
+      "light": {
+        "en": "Keep the room dark or very dim. Direct sunlight heats the compost.",
+        "mr": "खोलीत अंधार किंवा अगदी मंद प्रकाश ठेवा. थेट सूर्यप्रकाश टाळा."
+      },
+      "cleanliness": {
+        "en": "Keep doors sealed with insect mesh. Disinfect tools and hands before checking beds.",
+        "mr": "दरवाजे व खिडक्यांना कीटकनाशक जाळी लावा. बेड तपासण्यापूर्वी हात व अवजारे स्वच्छ करा."
+      },
+      "monitoring": {
+        "en": "Check compost core temperature with a clean thermometer—it should stay under 27°C.",
+        "mr": "स्वच्छ थर्मामीटरने कंपोस्टच्या आतील तापमान तपासा—ते २७°C पेक्षा कमी असावे."
+      }
+    },
+    {
+      "id": "casing_run",
+      "dayStart": 13,
+      "dayEnd": 19,
+      "name": {
+        "en": "Casing & Case Run",
+        "mr": "केसिंग माती थर व वाढ"
+      },
+      "tempMin": 22,
+      "tempMax": 25,
+      "humidityMin": 85,
+      "humidityMax": 90,
+      "ventilation": {
+        "en": "Keep fresh air low until white threads appear near the top of the casing soil.",
+        "mr": "केसिंग मातीच्या वरच्या थरावर पांढरे धागे दिसेपर्यंत ताजी हवा कमी ठेवा."
+      },
+      "watering": {
+        "en": "Lightly mist the casing soil in small intervals so it stays moist like a squeezed sponge—never soak through to the compost.",
+        "mr": "केसिंग मातीवर हलक्या फवारणीने ओलावा टिकवा (पिळलेल्या स्पंजसारखी ओल). पाणी खाली कंपोस्टपर्यंत जाऊ देऊ नका."
+      },
+      "light": {
+        "en": "Dark or dim lighting while mycelium colonizes the casing layer.",
+        "mr": "बुरशी केसिंग मातीमध्ये वाढत असताना अंधार किंवा मंद प्रकाश ठेवा."
+      },
+      "cleanliness": {
+        "en": "Use only pasteurized or formalin-treated casing soil. Keep floors clean and free of standing water.",
+        "mr": "फक्त निर्जंतुक केलेली केसिंग माती वापरा. फरशीवर पाणी साचू देऊ नका."
+      },
+      "monitoring": {
+        "en": "Watch for fine white mycelial strands reaching the casing surface around Day 17–19.",
+        "mr": "दिवस १७–१९ दरम्यान केसिंग मातीच्या पृष्ठभागावर पांढरे तंतू येताना पहा."
+      }
+    },
+    {
+      "id": "pinning",
+      "dayStart": 20,
+      "dayEnd": 24,
+      "name": {
+        "en": "Pinhead Initiation",
+        "mr": "पिनहेड (लहान कोंब) तयार होणे"
+      },
+      "tempMin": 15,
+      "tempMax": 18,
+      "humidityMin": 85,
+      "humidityMax": 90,
+      "ventilation": {
+        "en": "Open fresh air vents! Dropping temperature to 15–18°C and lowering CO₂ triggers pinhead formation.",
+        "mr": "ताज्या हवेसाठी व्हेंट्स उघडा! तापमान १५–१८°C पर्यंत खाली आणल्याने व ताज्या हवेमुळे पिनहेड्स फुटतात."
+      },
+      "watering": {
+        "en": "Only very fine gentle mist if casing surface dries out. Never spray heavy streams onto emerging pinheads.",
+        "mr": "मातीचा पृष्ठभाग कोरडा वाटल्यास फक्त हलके धुके फवारा. नव्या कोंबांवर जोरदार पाणी टाळा."
+      },
+      "light": {
+        "en": "Provide gentle indirect room light for a few hours when inspecting beds.",
+        "mr": "तपासणीसाठी खोलीत सौम्य अप्रत्यक्ष प्रकाश चालू ठेवू शकता."
+      },
+      "cleanliness": {
+        "en": "Remove any dead or yellowed pinheads cleanly to prevent bacterial rot.",
+        "mr": "मेलेले किंवा पिवळसर झालेले लहान कोंब काढून टाका जेणेकरून कुजवा पसरणार नाही."
+      },
+      "monitoring": {
+        "en": "Look closely for 2–5 mm pearl-white round pinheads dotting the dark casing soil.",
+        "mr": "काळ्या केसिंग मातीवर २–५ मिमी आकाराचे पांढऱ्या मोत्यासारखे लहान कोंब पहा."
+      }
+    },
+    {
+      "id": "button_growth",
+      "dayStart": 25,
+      "dayEnd": 29,
+      "name": {
+        "en": "Button Growth & Cap Swelling",
+        "mr": "बटण वाढ व टोपी भरणे"
+      },
+      "tempMin": 15,
+      "tempMax": 18,
+      "humidityMin": 82,
+      "humidityMax": 88,
+      "ventilation": {
+        "en": "Maintain steady fresh air circulation (4–6 air changes/hour) so caps grow plump, thick, and firm.",
+        "mr": "ताज्या हवेचा सतत प्रवाह ठेवा जेणेकरून बटण अळिंबी घट्ट, गोल व वजनदार वाढेल."
+      },
+      "watering": {
+        "en": "Mist lightly between clusters; allow surface moisture on mushroom caps to dry within 1–2 hours via airflow.",
+        "mr": "घडांमधील जागेत हलकी फवारणी करा; अळिंबीच्या टोपीवरील ओलावा हवेने १–२ तासांत सुकायला हवा."
+      },
+      "light": {
+        "en": "Dim indirect light only; bright sun can discolor white caps.",
+        "mr": "फक्त मंद अप्रत्यक्ष प्रकाश; प्रखर उजेडामुळे पांढरा रंग पिवळसर होऊ शकतो."
+      },
+      "cleanliness": {
+        "en": "Keep insect traps active against sciarid/phorid flies and remove any spotted mushrooms early.",
+        "mr": "अळिंबी माशी रोखण्यासाठी ट्रॅप्स लावा आणि डाग पडलेली अळिंबी वेळीच काढा."
+      },
+      "monitoring": {
+        "en": "Measure cap firmness and watch the underside veil—buttons swell quickly from 1.5 cm to 4 cm.",
+        "mr": "बटण १.५ सेमीपासून ४ सेमीपर्यंत वेगाने वाढतात; टोपीचा घट्टपणा व खालचा पडदा तपासा."
+      }
+    },
+    {
+      "id": "harvest_maturity",
+      "dayStart": 30,
+      "dayEnd": 35,
+      "name": {
+        "en": "Harvest Maturity & First Flush",
+        "mr": "काढणी अवस्था (पहिले पीक)"
+      },
+      "tempMin": 15,
+      "tempMax": 18,
+      "humidityMin": 80,
+      "humidityMax": 85,
+      "ventilation": {
+        "en": "Keep fresh air high to preserve bright white color and prevent cap cracking or spotting.",
+        "mr": "अळिंबीचा पांढरा रंग टिकवण्यासाठी व डाग टाळण्यासाठी भरपूर ताजी हवा ठेवा."
+      },
+      "watering": {
+        "en": "Pause watering 4–6 hours before harvesting so caps are dry and clean. Water lightly after harvesting flush.",
+        "mr": "काढणीपूर्वी ४–६ तास पाणी फवारणी थांबवा म्हणजे अळिंबी स्वच्छ व कोरडी निघेल. काढणीनंतर हलके पाणी द्या."
+      },
+      "light": {
+        "en": "Moderate work light only while harvesting.",
+        "mr": "काढणी करताना कामापुरता प्रकाश वापरा."
+      },
+      "cleanliness": {
+        "en": "Trim soil ends with a clean knife, fill harvest holes with fresh sterile casing soil for the second flush.",
+        "mr": "स्वच्छ सुरीने मातीचा भाग कापा आणि काढणीमुळे पडलेले खड्डे स्वच्छ केसिंग मातीने भरा."
+      },
+      "monitoring": {
+        "en": "Harvest daily once caps reach 3.5–5.5 cm before the veil breaks and dark gills open.",
+        "mr": "३.५–५.५ सेमी आकार झाल्यावर खालचा पडदा फाटण्यापूर्वीच दररोज काढणी करा."
+      }
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stageId": "spawn_run",
+      "size": { "en": "Grain spawn only (0 mm mushroom)", "mr": "फक्त बियाणे कण (० मिमी)" },
+      "description": { "en": "Spawning day. Grain spawn is evenly mixed into pasteurized dark compost beds.", "mr": "लागवडीचा दिवस. पाश्चराइज्ड कंपोस्टमध्ये बियाणे (स्पॉन) समप्रमाणात मिसळले आहे." },
+      "nextExpect": { "en": "Mycelium will rest and begin sending out tiny white hairs around each grain.", "mr": "उद्यापासून प्रत्येक कणाभोवती पांढरे सूक्ष्म धागे फुटू लागतील." }
+    },
+    {
+      "day": 2,
+      "stageId": "spawn_run",
+      "size": { "en": "Microscopic hyphae (< 1 mm)", "mr": "अतिसूक्ष्म धागे (< १ मिमी)" },
+      "description": { "en": "Spawn grains awaken in the warm compost and start absorbing nutrients.", "mr": "उबदार कंपोस्टमध्ये स्पॉन सक्रिय होऊन अन्नद्रव्ये शोषण्यास सुरुवात करते." },
+      "nextExpect": { "en": "Faint white halos will appear around grains inside the bed.", "mr": "कंपोस्टच्या आत कणांभोवती पांढरे वलय दिसू लागेल." }
+    },
+    {
+      "day": 3,
+      "stageId": "spawn_run",
+      "size": { "en": "2–3 mm white halos", "mr": "२–३ मिमी पांढरे वलय" },
+      "description": { "en": "Initial fuzzy white mycelium becomes visible on and around spawn grains.", "mr": "स्पॉनच्या कणांभोवती कापसासारखे पांढरे बुरशीचे जाळे दिसू लागते." },
+      "nextExpect": { "en": "White threads will branch outward into neighboring straw strands.", "mr": "पांढरे तंतू शेजारच्या कंपोस्ट काड्यांवर पसरतील." }
+    },
+    {
+      "day": 4,
+      "stageId": "spawn_run",
+      "size": { "en": "5 mm mycelial patches", "mr": "५ मिमी पांढरे ठिपके" },
+      "description": { "en": "Silky white threads spread steadily across individual compost particles.", "mr": "रेशमी पांढरे धागे कंपोस्टच्या कणांवर वेगाने पसरत आहेत." },
+      "nextExpect": { "en": "Nearby mycelial colonies will begin linking together.", "mr": "जवळपासच्या बुरशीच्या वसाहती एकमेकांशी जोडल्या जातील." }
+    },
+    {
+      "day": 5,
+      "stageId": "spawn_run",
+      "size": { "en": "1 cm spreading webs", "mr": "१ सेमी पसरणारे जाळे" },
+      "description": { "en": "Mycelial patches connect into larger feathery networks (about 20% colonized).", "mr": "बुरशीचे ठिपके जोडून मोठे पांढरे जाळे तयार होते (सुमारे २०% वाढ)." },
+      "nextExpect": { "en": "Compost aroma becomes pleasant and sweet-mushroomy.", "mr": "कंपोस्टला हलका अळिंबीसारखा गोडसर वास येऊ लागेल." }
+    },
+    {
+      "day": 6,
+      "stageId": "spawn_run",
+      "size": { "en": "~30% bed coverage", "mr": "सुमारे ३०% बेड व्याप्त" },
+      "description": { "en": "White mycelium thickens throughout the upper and middle compost layers.", "mr": "वरच्या व मधल्या कंपोस्ट थरात पांढरे जाळे दाट होत चालले आहे." },
+      "nextExpect": { "en": "Noticeable heat generation inside beds—check temperature carefully.", "mr": "बेडच्या आत उष्णता वाढू शकते—तापमान काळजीपूर्वक तपासा." }
+    },
+    {
+      "day": 7,
+      "stageId": "spawn_run",
+      "size": { "en": "~40% bed coverage", "mr": "सुमारे ४०% बेड व्याप्त" },
+      "description": { "en": "Dense cottony mycelium binds dark straw pieces into pale marbled clusters.", "mr": "दाट पांढरे जाळे कंपोस्टच्या काड्यांना घट्ट बांधू लागले आहे." },
+      "nextExpect": { "en": "Halfway colonization of the compost bed within the next 2 days.", "mr": "पुढील २ दिवसांत अर्धा बेड पांढरा होईल." }
+    },
+    {
+      "day": 8,
+      "stageId": "spawn_run",
+      "size": { "en": "~55% bed coverage", "mr": "सुमारे ५५% बेड व्याप्त" },
+      "description": { "en": "Over half the compost bed now shows bright, healthy white mycelial growth.", "mr": "अर्ध्याहून अधिक कंपोस्ट बेडमध्ये निरोगी पांढरी वाढ दिसते." },
+      "nextExpect": { "en": "Deep lower layers of compost will turn whitish-grey.", "mr": "कंपोस्टचा खालचा थरही पांढरट-राखाडी होऊ लागेल." }
+    },
+    {
+      "day": 9,
+      "stageId": "spawn_run",
+      "size": { "en": "~70% bed coverage", "mr": "सुमारे ७०% बेड व्याप्त" },
+      "description": { "en": "Vigorous colonization—mycelium forms thicker white cords across the bed.", "mr": "वेगवान वाढ—बेडवर जाड पांढऱ्या रेषा (रहिझोमॉर्फ्स) तयार होत आहेत." },
+      "nextExpect": { "en": "Remaining dark pockets will rapidly fill with mycelium.", "mr": "उरलेले काळे भाग वेगाने पांढऱ्या जाळ्याने भरतील." }
+    },
+    {
+      "day": 10,
+      "stageId": "spawn_run",
+      "size": { "en": "~82% bed coverage", "mr": "सुमारे ८२% बेड व्याप्त" },
+      "description": { "en": "Most of the compost is knitted together into a firm, light-colored cake.", "mr": "बहुतेक कंपोस्ट घट्ट बांधला गेला असून रंग फिकट पांढरा झाला आहे." },
+      "nextExpect": { "en": "Final 2 days to reach full 100% spawn run completion.", "mr": "स्पॉन रन १००% पूर्ण होण्यास शेवटचे २ दिवस." }
+    },
+    {
+      "day": 11,
+      "stageId": "spawn_run",
+      "size": { "en": "~92% bed coverage", "mr": "सुमारे ९२% बेड व्याप्त" },
+      "description": { "en": "Nearly complete colonization; smooth white webbing covers the surface.", "mr": "जवळपास पूर्ण वाढ झाली असून पृष्ठभागावर पांढरा थर दिसतो." },
+      "nextExpect": { "en": "Prepare clean, pasteurized casing soil for application on Day 13.", "mr": "दिवस १३ साठी निर्जंतुक केसिंग माती तयार ठेवा." }
+    },
+    {
+      "day": 12,
+      "stageId": "spawn_run",
+      "size": { "en": "100% colonized compost", "mr": "१००% पांढरा कंपोस्ट" },
+      "description": { "en": "Full spawn run achieved! The entire compost bed is uniformly creamy-white.", "mr": "स्पॉन रन पूर्ण! संपूर्ण कंपोस्ट बेड एकसमान पांढरट-मलई रंगाचा झाला आहे." },
+      "nextExpect": { "en": "Tomorrow apply a 3–4 cm layer of moist pasteurized casing soil.", "mr": "उद्या ३–४ सेमी ओलसर केसिंग मातीचा थर पसरवा." }
+    },
+    {
+      "day": 13,
+      "stageId": "casing_run",
+      "size": { "en": "3.5 cm dark casing layer", "mr": "३.५ सेमी काळा केसिंग थर" },
+      "description": { "en": "Fresh dark casing soil is spread evenly (3–4 cm thick) over the white compost.", "mr": "पांढऱ्या कंपोस्टवर ३–४ सेमी जाडीची ताजी काळी केसिंग माती पसरवली आहे." },
+      "nextExpect": { "en": "Mycelium from below will start growing upward into the moist casing.", "mr": "खालच्या थरातील बुरशी ओलसर केसिंग मातीमध्ये वर चढू लागेल." }
+    },
+    {
+      "day": 14,
+      "stageId": "casing_run",
+      "size": { "en": "Sub-surface growth", "mr": "मातीखालील वाढ" },
+      "description": { "en": "Mycelium enters the bottom of the casing layer while the top stays dark.", "mr": "बुरशी केसिंग मातीच्या खालच्या भागात शिरते; वरचा भाग काळाच दिसतो." },
+      "nextExpect": { "en": "Keep casing moist with gentle misting—never let it dry out or crust.", "mr": "हलक्या फवारणीने माती मऊ व ओलसर ठेवा—कोरडी पडू देऊ नका." }
+    },
+    {
+      "day": 15,
+      "stageId": "casing_run",
+      "size": { "en": "1–2 mm tips emerging", "mr": "१–२ मिमी पांढरे ठिपके" },
+      "description": { "en": "First fine white mycelial tips begin peeking up through casing crevices.", "mr": "केसिंग मातीच्या फटीतून पहिले पांढरे तंतू वर डोकावू लागतात." },
+      "nextExpect": { "en": "Scattered white threads will appear across the soil surface.", "mr": "मातीवर ठिकठिकाणी पांढरे धागे पसरलेले दिसतील." }
+    },
+    {
+      "day": 16,
+      "stageId": "casing_run",
+      "size": { "en": "Scattered white threads", "mr": "विखुरलेले पांढरे धागे" },
+      "description": { "en": "Thickening white mycelial strands appear across 25% of the casing top.", "mr": "केसिंग मातीच्या सुमारे २५% पृष्ठभागावर पांढरे धागे पसरतात." },
+      "nextExpect": { "en": "Strands will form thicker cord-like rhizomorphs tomorrow.", "mr": "उद्या हे धागे अधिक जाड व मजबूत होतील." }
+    },
+    {
+      "day": 17,
+      "stageId": "casing_run",
+      "size": { "en": "45% surface webbing", "mr": "४५% पृष्ठभाग व्याप्त" },
+      "description": { "en": "Healthy cord-like white strands weave across nearly half the casing layer.", "mr": "निरोगी पांढऱ्या तंतूंचे जाळे जवळपास अर्ध्या मातीवर पसरते." },
+      "nextExpect": { "en": "Surface webbing will reach 70–80% coverage soon.", "mr": "लवकरच ७०–८०% पृष्ठभागावर पांढरी वाढ दिसेल." }
+    },
+    {
+      "day": 18,
+      "stageId": "casing_run",
+      "size": { "en": "70% surface webbing", "mr": "७०% पृष्ठभाग व्याप्त" },
+      "description": { "en": "Dense mycelial network nears the full surface; avoid over-matting (stroma).", "mr": "दाट जाळे पृष्ठभागावर येते; जास्त जाड पांढरा थर (स्ट्रोमा) होऊ देऊ नका." },
+      "nextExpect": { "en": "Final day of warm case run before cooling down to trigger fruiting.", "mr": "उबदार अवस्थेचा शेवटचा टप्पा; नंतर तापमान कमी करावे लागेल." }
+    },
+    {
+      "day": 19,
+      "stageId": "casing_run",
+      "size": { "en": "85% ready surface", "mr": "८५% तयार पृष्ठभाग" },
+      "description": { "en": "Mycelium has colonized the casing soil and forms tiny white knots underneath.", "mr": "बुरशीने केसिंग माती पूर्ण व्यापली असून खाली सूक्ष्म गाठी तयार होत आहेत." },
+      "nextExpect": { "en": "Tomorrow start cooling the room to 15–18°C and open fresh air vents!", "mr": "उद्या खोलीचे तापमान १५–१८°C वर आणा आणि ताजी हवा सुरू करा!" }
+    },
+    {
+      "day": 20,
+      "stageId": "pinning",
+      "size": { "en": "1–2 mm mycelial knots", "mr": "१–२ मिमी पांढऱ्या गाठी" },
+      "description": { "en": "Fresh air and cool temperatures signal the mycelium to knot into pinheads.", "mr": "थंड हवा व ताज्या ऑक्सिजनमुळे बुरशीचे रूपांतर सूक्ष्म गाठींत होते." },
+      "nextExpect": { "en": "Distinct tiny pearl-white pinheads will pop up tomorrow.", "mr": "उद्या मातीवर मोत्यासारखे लहान पिनहेड्स स्पष्ट दिसू लागतील." }
+    },
+    {
+      "day": 21,
+      "stageId": "pinning",
+      "size": { "en": "2–4 mm pinheads", "mr": "२–४ मिमी पिनहेड्स" },
+      "description": { "en": "Tiny white spherical pinheads appear like scattered pearls on dark soil.", "mr": "काळ्या मातीवर पांढऱ्या मोत्यांसारखे लहान पिनहेड्स स्पष्ट दिसतात." },
+      "nextExpect": { "en": "Pinheads will double in diameter over the next 48 hours.", "mr": "पुढील ४८ तासांत हे कोंब आकाराने दुप्पट होतील." }
+    },
+    {
+      "day": 22,
+      "stageId": "pinning",
+      "size": { "en": "4–6 mm pinheads", "mr": "४–६ मिमी पिनहेड्स" },
+      "description": { "en": "Hundreds of small round primordia swell cleanly across the bed.", "mr": "शेकडो लहान गोल कोंब बेडवर एकसारखे फुगू लागतात." },
+      "nextExpect": { "en": "Short thick white stems will start lifting the tiny round caps.", "mr": "लहान पांढरे देठ वर येऊन टोपीला उचलून धरतील." }
+    },
+    {
+      "day": 23,
+      "stageId": "pinning",
+      "size": { "en": "6–9 mm pea-sized pins", "mr": "६–९ मिमी वाटाण्याएवढे कोंब" },
+      "description": { "en": "Pea-sized young mushrooms show a clear distinction between stem and cap.", "mr": "वाटाण्याएवढ्या आकाराच्या कोंबांमध्ये देठ व टोपी वेगळी दिसू लागते." },
+      "nextExpect": { "en": "Clusters expand to marble size (1–1.5 cm) as moisture feeds growth.", "mr": "ओलावा व पोषणामुळे कोंब गोट्यांच्या आकाराचे (१–१.५ सेमी) होतील." }
+    },
+    {
+      "day": 24,
+      "stageId": "pinning",
+      "size": { "en": "1.0–1.4 cm mini buttons", "mr": "१.०–१.४ सेमी लहान बटण" },
+      "description": { "en": "Mini buttons stand firmly above the casing soil with smooth white domes.", "mr": "लहान बटण मातीवर ताठ उभे राहतात आणि टोपी गुळगुळीत पांढरी दिसते." },
+      "nextExpect": { "en": "Rapid cap swelling stage begins—ensure steady fresh air!", "mr": "टोपी झपाट्याने भरण्याची अवस्था सुरू होते—ताजी हवा कायम ठेवा!" }
+    },
+    {
+      "day": 25,
+      "stageId": "button_growth",
+      "size": { "en": "1.5–2.0 cm marble buttons", "mr": "१.५–२.० सेमी बटण" },
+      "description": { "en": "Marble-sized firm buttons with thick stems and tight, rounded caps.", "mr": "गोट्याएवढ्या आकाराचे घट्ट बटण—जाड देठ व गोल बंद टोपी." },
+      "nextExpect": { "en": "Buttons will expand noticeably every 12 hours.", "mr": "दर १२ तासांनी बटणांचा आकार स्पष्टपणे वाढलेला दिसेल." }
+    },
+    {
+      "day": 26,
+      "stageId": "button_growth",
+      "size": { "en": "2.0–2.6 cm young buttons", "mr": "२.०–२.६ सेमी वाढणारे बटण" },
+      "description": { "en": "Caps thicken and grow smoothly while the underside veil stays tightly sealed.", "mr": "टोप्या जाड व वजनदार होत आहेत; खालचा पडदा घट्ट बंद आहे." },
+      "nextExpect": { "en": "Neighboring mushrooms in clusters begin touching lightly.", "mr": "घडांमधील शेजारच्या अळिंबी एकमेकींना स्पर्श करू लागतील." }
+    },
+    {
+      "day": 27,
+      "stageId": "button_growth",
+      "size": { "en": "2.6–3.2 cm medium buttons", "mr": "२.६–३.२ सेमी मध्यम बटण" },
+      "description": { "en": "Plump white buttons take their classic dome silhouette above the casing.", "mr": "मातीवर गोल घुमटाकार पांढरे बटण आकर्षक आकार घेतात." },
+      "nextExpect": { "en": "Caps approach 3.5 cm—early large buttons may be ready in 2–3 days.", "mr": "टोप्या ३.५ सेमीजवळ पोहोचतील; मोठी बटणे २–३ दिवसांत काढणीला येतील." }
+    },
+    {
+      "day": 28,
+      "stageId": "button_growth",
+      "size": { "en": "3.0–3.8 cm firm buttons", "mr": "३.०–३.८ सेमी घट्ट बटण" },
+      "description": { "en": "Heavy, dense button clusters develop strong stems and bright white skin.", "mr": "वजनदार व घट्ट बटण तयार होत असून रंग स्वच्छ पांढरा राहतो." },
+      "nextExpect": { "en": "Maintain 82–85% RH so caps stay firm without bacterial spotting.", "mr": "८२–८५% आर्द्रता ठेवा म्हणजे टोपीवर डाग न पडता घट्टपणा टिकेल." }
+    },
+    {
+      "day": 29,
+      "stageId": "button_growth",
+      "size": { "en": "3.5–4.2 cm pre-harvest buttons", "mr": "३.५–४.२ सेमी काढणीपूर्व बटण" },
+      "description": { "en": "Most buttons are nearly full-sized with tight closed veils underneath.", "mr": "बहुतेक बटणे पूर्ण आकाराजवळ असून खालचा पडदा अजून बंद आहे." },
+      "nextExpect": { "en": "First prime harvest window opens tomorrow! Prepare clean harvest baskets.", "mr": "उद्या काढणीची सर्वोत्तम वेळ सुरू होते! स्वच्छ टोपल्या तयार ठेवा." }
+    },
+    {
+      "day": 30,
+      "stageId": "harvest_maturity",
+      "size": { "en": "4.0–4.8 cm prime buttons", "mr": "४.०–४.८ सेमी उत्तम बटण" },
+      "description": { "en": "Peak market quality! Plump, crisp white caps with closed veils ready for picking.", "mr": "सर्वोत्तम बाजार गुणवत्ता! घट्ट, पांढरे बटण काढणीसाठी पूर्ण तयार आहेत." },
+      "nextExpect": { "en": "Pick largest closed buttons first so smaller ones beside them can grow.", "mr": "आधी मोठी बंद बटणे काढा म्हणजे शेजारच्या लहान बटणांना वाढायला जागा मिळेल." }
+    },
+    {
+      "day": 31,
+      "stageId": "harvest_maturity",
+      "size": { "en": "4.5–5.2 cm harvest peak", "mr": "४.५–५.२ सेमी काढणी शिखर" },
+      "description": { "en": "Heavy first-flush harvesting day. Smooth white caps reach full commercial weight.", "mr": "पहिल्या पिकाचा मुख्य काढणी दिवस. अळिंबी पूर्ण व्यावसायिक वजनाची होते." },
+      "nextExpect": { "en": "Pick promptly before caps flatten and veils tear open.", "mr": "टोपी सपाट होऊन पडदा फाटण्यापूर्वीच त्वरित काढणी करा." }
+    },
+    {
+      "day": 32,
+      "stageId": "harvest_maturity",
+      "size": { "en": "4.8–5.5 cm full buttons", "mr": "४.८–५.५ सेमी पूर्ण बटण" },
+      "description": { "en": "Remaining buttons reach maximum size; some earliest caps stretch their veils.", "mr": "उरलेली बटणे कमाल आकाराला पोहोचतात; काहींचा खालचा पडदा ताणला जातो." },
+      "nextExpect": { "en": "Any unpicked caps will open tomorrow, exposing pink-brown gills.", "mr": "वेळेवर न काढल्यास उद्या टोपी उघडून खालचे गुलाबी-तपकिरी भाग दिसतील." }
+    },
+    {
+      "day": 33,
+      "stageId": "harvest_maturity",
+      "size": { "en": "5.0–5.8 cm (late harvest)", "mr": "५.०–५.८ सेमी (उशिराची काढणी)" },
+      "description": { "en": "Late-stage buttons begin flattening slightly; veils start opening on older caps.", "mr": "उशिराची बटणे किंचित सपाट होऊ लागतात आणि जुन्या टोप्यांचा पडदा उघडू लागतो." },
+      "nextExpect": { "en": "Clear remaining first-flush mushrooms and clean off dead stubs.", "mr": "उरलेली अळिंबी काढून टाका व वाळलेले देठ स्वच्छ करा." }
+    },
+    {
+      "day": 34,
+      "stageId": "harvest_maturity",
+      "size": { "en": "5.2–6.0 cm open caps (over-mature)", "mr": "५.२–६.० सेमी उघडलेली टोपी" },
+      "description": { "en": "Veils break on unpicked mushrooms, showing pink-brown gills underneath.", "mr": "न काढलेल्या अळिंबीचा पडदा फाटून खाली गुलाबी-तपकिरी कल्ले (गिल्स) दिसतात." },
+      "nextExpect": { "en": "Patch harvest holes with fresh casing soil and mist lightly for Flush 2.", "mr": "काढणीचे खड्डे नवीन केसिंग मातीने भरा आणि दुसऱ्या पिकासाठी हलकी फवारणी करा." }
+    },
+    {
+      "day": 35,
+      "stageId": "harvest_maturity",
+      "size": { "en": "Flush 1 complete · Bed reset", "mr": "पहिले पीक पूर्ण · बेड स्वच्छता" },
+      "description": { "en": "First flush ends. Clean casing beds are patched and watered for the second flush.", "mr": "पहिले पीक संपले आहे. दुसऱ्या पिकासाठी बेड स्वच्छ करून केसिंग दुरुस्त करा." },
+      "nextExpect": { "en": "New second-flush pinheads typically appear 5–7 days after bed cleanup.", "mr": "स्वच्छतेनंतर ५–७ दिवसांत दुसऱ्या पिकाचे नवीन कोंब येऊ लागतात." }
+    }
+  ]
+}
